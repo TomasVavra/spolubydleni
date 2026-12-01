@@ -7,7 +7,9 @@ formulář sbírá Netlify Forms. Vše zdarma, funguje i ze soukromého repa.
 
 - Web: https://spolubydleni-praha.netlify.app (Netlify projekt `spolubydleni-praha`, tým `tomas-vavra`)
 - Napojeno na GitHub, každý push do `main` se nasadí automaticky.
-- Form detection zapnutá (2026-12-01).
+- Form detection zapnutá, formulář `zajem` funguje (otestováno 2026-12-01).
+- Viditelnost: produkce veřejná, deploy previews jen pro tým.
+- Notifikace o novém zájemci chodí na info@vypovednik.cz (předmět „Nový zájemce – spolubydlení“).
 - Správce v zásadách: Tomáš Vávra, info@vypovednik.cz.
 
 ## Postup (jednorázově, ~10 minut)
