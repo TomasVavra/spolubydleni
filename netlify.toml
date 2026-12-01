@@ -1,0 +1,3 @@
+# Landing page — statický web ze složky landing/, formulář přes Netlify Forms.
+[build]
+  publish = "landing"

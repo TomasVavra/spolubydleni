@@ -44,9 +44,9 @@ Kandidáti: FB skupiny o spolubydlení v Praze (obě skupiny), skupiny fakult/ko
 
 Později: důvěra — ověřené profily, reference od bývalých spolubydlících.
 
-## Rozsah MVP ❓
+## Rozsah MVP ✅
 
-Návrh minimální verze:
+Minimální verze:
 
 - registrace + profil (preference, rozpočet, lokalita, termín, pár řádků o sobě)
 - seznam / vyhledávání profilů s filtry

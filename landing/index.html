@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spolubydlení – najdi lidi, se kterými chceš bydlet</title>
+  <meta name="description" content="Najdi lidi, se kterými chceš bydlet, a seženete spolu větší byt. Nebo dohledej posledního do party. Praha.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap&subset=latin-ext" rel="stylesheet">
+  <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+  <header class="top">
+    <a class="wordmark" href="/">spolubydlení</a>
+    <a class="top-link" href="#zapojit">Zapojit se</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Spolubydlení, kde hledáš lidi, ne jen pokoj</h1>
+        <p class="lede">Najdi lidi, se kterými chceš bydlet, a teprve pak spolu sežeňte byt. Nebo dohledej posledního do party, když už byt máte.</p>
+        <a class="button" href="#zapojit">Chci vědět o spuštění</a>
+        <p class="note">Připravujeme pro Prahu. Zatím sbíráme zájemce.</p>
+      </div>
+
+      <figure class="plan">
+        <svg viewBox="0 0 400 300" role="img" aria-labelledby="plan-popis">
+          <title id="plan-popis">Půdorys bytu 4+1: tři pokoje obsazené, čtvrtý volný</title>
+          <defs>
+            <pattern id="srafy" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+              <line x1="0" y1="0" x2="0" y2="10" stroke="#1E2A38" stroke-width="1.2" opacity=".28"/>
+            </pattern>
+          </defs>
+
+          <!-- podlahy -->
+          <rect class="room r1" x="10" y="10" width="130" height="120" fill="#F5C842"/>
+          <rect class="room r2" x="140" y="10" width="120" height="120" fill="#9CCBB4"/>
+          <rect class="room r3" x="260" y="10" width="130" height="120" fill="#F3A6B5"/>
+          <rect x="10" y="130" width="380" height="45" fill="#FFFFFF"/>
+          <rect x="10" y="175" width="140" height="115" fill="#E6EBEF"/>
+          <rect x="150" y="175" width="110" height="115" fill="#BFD8EC"/>
+          <rect x="260" y="175" width="130" height="115" fill="#FFFFFF"/>
+          <rect class="free" x="260" y="175" width="130" height="115" fill="url(#srafy)"/>
+
+          <!-- vnitřní zdi s mezerami pro dveře -->
+          <g stroke="#1E2A38" stroke-width="3" fill="none" stroke-linecap="square">
+            <path d="M140 10 V130"/>
+            <path d="M260 10 V130"/>
+            <path d="M10 130 H95 M125 130 H190 M220 130 H320 M350 130 H390"/>
+            <path d="M10 175 H40 M70 175 H190 M220 175 H300 M330 175 H390"/>
+            <path d="M150 175 V290"/>
+            <path d="M260 175 V290"/>
+          </g>
+          <!-- obvodová zeď -->
+          <rect x="10" y="10" width="380" height="280" fill="none" stroke="#1E2A38" stroke-width="7"/>
+
+          <!-- popisky -->
+          <g class="label l1"><text x="24" y="40" class="name">Kuba</text><text x="24" y="58" class="area">pokoj 14 m²</text></g>
+          <g class="label l2"><text x="154" y="40" class="name">Bára</text><text x="154" y="58" class="area">pokoj 12 m²</text></g>
+          <g class="label l3"><text x="274" y="40" class="name">Ondra</text><text x="274" y="58" class="area">pokoj 15 m²</text></g>
+          <text x="24" y="205" class="area">kuchyň</text>
+          <text x="164" y="205" class="area">koupelna</text>
+          <g class="label l4">
+            <text x="325" y="240" class="question" text-anchor="middle">?</text>
+            <text x="325" y="270" class="area" text-anchor="middle">volný pokoj 13 m²</text>
+          </g>
+        </svg>
+        <figcaption>4+1 na Žižkově. Kuba, Bára a Ondra hledají čtvrtého.</figcaption>
+      </figure>
+    </section>
+
+    <section class="steps" aria-labelledby="jak">
+      <h2 id="jak">Jak to bude fungovat</h2>
+      <ol>
+        <li>
+          <h3>Vyplníš profil</h3>
+          <p>Kde chceš bydlet, kolik dáš za nájem, od kdy a jaký jsi spolubydlící.</p>
+        </li>
+        <li>
+          <h3>Najdeš lidi</h3>
+          <p>Prohlížíš profily podle lokality, rozpočtu a termínu a napíšeš těm, kdo ti sednou.</p>
+        </li>
+        <li>
+          <h3>Dáte se do party</h3>
+          <p>Založíte skupinu, doplníte ji a hledáte byt spolu. Ve třech nebo ve čtyřech dosáhnete na byt, na který by sám nikdo z vás neměl.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="signup" id="zapojit" aria-labelledby="zapojit-nadpis">
+      <h2 id="zapojit-nadpis">Dej vědět, že máš zájem</h2>
+      <p class="signup-lede">Napíšeme ti jednou, až spustíme. Nic dalšího ti posílat nebudeme.</p>
+
+      <form name="zajem" method="POST" action="/dekujeme.html" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="zajem">
+        <input type="hidden" name="zdroj" id="zdroj" value="">
+        <p class="hp"><label>Tohle nevyplňuj: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+
+        <fieldset class="choices">
+          <legend>Co hledáš?</legend>
+          <label class="choice c1">
+            <input type="radio" name="hledam" value="parta" required>
+            <span>Partu, se kterou si pronajmu větší byt</span>
+          </label>
+          <label class="choice c2">
+            <input type="radio" name="hledam" value="spolubydlici-do-meho-bytu">
+            <span>Spolubydlícího do bytu, který už mám</span>
+          </label>
+          <label class="choice c3">
+            <input type="radio" name="hledam" value="pokoj">
+            <span>Volný pokoj u někoho</span>
+          </label>
+        </fieldset>
+
+        <fieldset class="inline">
+          <legend>Studuješ, nebo pracuješ? <span class="optional">(nepovinné)</span></legend>
+          <label><input type="radio" name="jsem" value="student"> studuju</label>
+          <label><input type="radio" name="jsem" value="pracuji"> pracuju</label>
+          <label><input type="radio" name="jsem" value="oboji"> obojí</label>
+        </fieldset>
+
+        <div class="email-row">
+          <label for="email">E-mail</label>
+          <div class="email-field">
+            <input id="email" type="email" name="email" autocomplete="email" required placeholder="jmeno@email.cz">
+            <button class="button" type="submit">Chci vědět o spuštění</button>
+          </div>
+        </div>
+
+        <p class="consent">Odesláním souhlasíš, že ti pošleme e-mail o spuštění. Víc v <a href="zasady.html">zásadách ochrany osobních údajů</a>.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="bottom">
+    <p>Spolubydlení je projekt ve vývoji. Praha, 2026.</p>
+    <a href="zasady.html">Ochrana osobních údajů</a>
+  </footer>
+
+  <script>
+    // odkud zájemce přišel: ?zdroj=fb-levne-byty
+    (function () {
+      var z = new URLSearchParams(location.search).get("zdroj");
+      if (z) document.getElementById("zdroj").value = z.slice(0, 60);
+    })();
+  </script>
+</body>
+</html>
