@@ -24,13 +24,18 @@ Něco mezi inzertním portálem a sociální sítí:
 - **skupiny**, které se dají dohromady a pronajmou si větší byt společně,
 - střednědobý pronájem (měsíce, ne noci ani roky).
 
-## Cílová skupina ❓
+## Cílová skupina ✅
 
-Kandidáti (vybrat jednu pro start):
+**Studenti VŠ a mladí pracující (cca 19–35) v Praze** — skupiny se překrývají
+(student v posledním ročníku ≈ absolvent v první práci), produkt je pro obě.
 
-- studenti VŠ v Praze (silná potřeba, nízká ochota platit, sezónní — září/únor)
-- mladí pracující 22–35 (vyšší rozpočet, celoroční poptávka)
-- lidé stěhující se za prací do Prahy, vč. cizinců (potřeba střednědobého bydlení)
+- studenti: silná potřeba, snadno dosažitelní (FB skupiny fakult a kolejí), sezónní špičky září/únor, nízká ochota platit
+- mladí pracující: celoroční poptávka, vyšší rozpočet, často chtějí větší byt ve skupině
+
+Mimo cílovku pro start: lidé stěhující se za prací / cizinci (chtějí rychle pokoj — pokrývá Flatio).
+
+❓ **Kanál pro start** — pro spuštění soustředit lidi na jedno místo (hustota > šíře).
+Kandidáti: FB skupiny o spolubydlení v Praze (obě skupiny), skupiny fakult/kolejí (studenti).
 
 ## Čím to bude lepší ❓
 
