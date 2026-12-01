@@ -6,7 +6,11 @@ Krátký dotazník v Google Forms — max. 2 minuty na vyplnění.
 i tabulku s odpověďmi jedním spuštěním (návod je v hlavičce skriptu).
 Odkaz pro respondenty pak zapiš sem:
 
-- Odkaz na dotazník: _(doplnit)_
+- Odkaz na dotazník (pro respondenty): https://docs.google.com/forms/d/e/1FAIpQLSdRXvVbuSTBQuNInCWHjyiqK4iemkRYeryL2oC96FCYCF8ibw/viewform
+- Úprava formuláře: https://docs.google.com/forms/d/1tWERSDH9VuDCz0SlovC9Ykr_RfihCp_WT5Ivq-naOPI/edit
+- Tabulka s odpověďmi: https://docs.google.com/spreadsheets/d/1PP_MA7NBS6RsLLcyTOYjf1Su0gvlPNG5w9K7gECcdqo/edit
+- Vlastník: Google účet otocsvojek@gmail.com (vytvořeno 2026-12-01)
+
 Odkaz posílat spolu s landing page, nebo zvlášť do skupin.
 
 **Úvodní text:**
