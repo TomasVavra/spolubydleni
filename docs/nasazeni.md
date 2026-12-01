@@ -3,10 +3,12 @@
 Landing page je ve složce `landing/` (čisté HTML + CSS, žádný build). Hostuje se na Netlify,
 formulář sbírá Netlify Forms. Vše zdarma, funguje i ze soukromého repa.
 
-## Před spuštěním
+## Aktuální stav
 
-V `landing/zasady.html` doplň **jméno správce** a **kontaktní e-mail** (hledej `[JMÉNO SPRÁVCE]`
-a `[KONTAKTNÍ E-MAIL]`). Bez toho stránku nespouštěj — sbíráš osobní údaje.
+- Web: https://spolubydleni-praha.netlify.app (Netlify projekt `spolubydleni-praha`, tým `tomas-vavra`)
+- Napojeno na GitHub, každý push do `main` se nasadí automaticky.
+- Form detection zapnutá (2026-12-01).
+- Správce v zásadách: Tomáš Vávra, info@vypovednik.cz.
 
 ## Postup (jednorázově, ~10 minut)
 

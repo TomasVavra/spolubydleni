@@ -10,3 +10,4 @@ Záznam důležitých rozhodnutí — co, kdy a proč.
 | 2026-12-01 | MVP: profil, vyhledávání s filtry, zprávy, skupiny. Bez inzerce bytů, plateb, smluv, hodnocení a mobilní appky | Co nejmenší verze, která ověří hlavní tahák (skupinové hledání) |
 | 2026-12-01 | Landing page na Netlify (hosting + Netlify Forms) | Zdarma i ze soukromého repa (GitHub Pages u soukromého repa vyžaduje placený účet), formulář bez vlastního backendu |
 | 2026-12-01 | Kritérium validace: ≥ 100 e-mailů za 4 týdny bez placené reklamy | Dost na to, aby šlo o skutečný zájem, ne jen o známé |
+| 2026-12-01 | Web na adrese spolubydleni-praha.netlify.app; kontakt správce zatím info@vypovednik.cz | Rychlé spuštění; vlastní e-mail/doménu řešit až s finálním názvem |
