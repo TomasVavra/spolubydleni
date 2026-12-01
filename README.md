@@ -4,15 +4,20 @@
 
 ## Myšlenka
 
-- hledání spolubydlících podle preferencí, ne jen inzerce bytů
+- hledání spolubydlících podle lidí a preferencí, ne jen podle bytu
 - sdílení jednoho pokoje ve dvou
 - skupiny lidí, které se dají dohromady a pronajmou si větší byt
 - střednědobý pronájem (měsíce, ne noci ani roky)
 
 ## Stav
 
-Fáze nápadu. Další kroky:
+Fáze nápadu, bez kódu.
 
-1. Brief — cílová skupina, čím je to lepší než Sreality / Bezrealitky / FB skupiny, rozsah MVP
-2. Ověření zájmu — landing page se sběrem e-mailů, příspěvky ve FB skupinách o spolubydlení
-3. MVP
+| Krok | Stav |
+|---|---|
+| Brief — [docs/brief.md](docs/brief.md) | rozpracováno |
+| Přehled konkurence — [docs/konkurence.md](docs/konkurence.md) | první verze |
+| Ověření zájmu — [docs/validace.md](docs/validace.md) | nezačato |
+| MVP | nezačato |
+
+Rozhodnutí se zapisují do [docs/rozhodnuti.md](docs/rozhodnuti.md).

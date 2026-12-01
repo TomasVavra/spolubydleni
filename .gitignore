@@ -1,0 +1,20 @@
+# OS / editory
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Prostředí a tajné údaje
+.env
+.env.*
+!.env.example
+
+# Závislosti a buildy
+node_modules/
+dist/
+build/
+.venv/
+__pycache__/
+
+# Logy
+*.log
