@@ -36,4 +36,5 @@ docs/prispevky.md   texty příspěvků do skupin
 docs/rozhovory.md   scénář rozhovorů
 docs/nasazeni.md    jak spustit landing page
 docs/rozhodnuti.md  log rozhodnutí
+nastroje/           pomocné skripty (vytvoření dotazníku v Google Forms)
 ```

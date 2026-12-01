@@ -16,7 +16,7 @@ a postuj za ni, nebo použij Reddit.
 > volné pokoje — a třeba se dát dohromady ve třech čtyřech na větší byt.
 >
 > Než začnu cokoli stavět, chci zjistit, jestli to vůbec dává smysl. Pomůžete mi s krátkým
-> dotazníkem? 5 otázek, 2 minuty: [ODKAZ NA DOTAZNÍK]
+> dotazníkem? Pár otázek, 2 minuty: [ODKAZ NA DOTAZNÍK]
 >
 > Díky! Výsledky sem pak klidně hodím.
 

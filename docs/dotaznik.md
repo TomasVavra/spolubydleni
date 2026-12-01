@@ -1,11 +1,17 @@
 # Dotazník
 
-Krátký dotazník (Google Forms nebo Tally) — max. 2 minuty na vyplnění.
+Krátký dotazník v Google Forms — max. 2 minuty na vyplnění.
+
+**Vytvoření:** skript [`nastroje/vytvor-dotaznik.gs`](../nastroje/vytvor-dotaznik.gs) založí formulář
+i tabulku s odpověďmi jedním spuštěním (návod je v hlavičce skriptu).
+Odkaz pro respondenty pak zapiš sem:
+
+- Odkaz na dotazník: _(doplnit)_
 Odkaz posílat spolu s landing page, nebo zvlášť do skupin.
 
 **Úvodní text:**
 > Připravujeme web, kde se dá hledat spolubydlení podle lidí, ne jen podle bytu — a dát se
-> dohromady na větší byt. Pomoz nám pochopit, jak spolubydlící hledáš teď. 5 otázek, 2 minuty.
+> dohromady na větší byt. Pomoz nám pochopit, jak spolubydlící hledáš teď. Pár otázek, 2 minuty.
 
 ## Otázky
 
@@ -34,7 +40,9 @@ Odkaz posílat spolu s landing page, nebo zvlášť do skupin.
    - Možná, kdybych o nich věděl(a) víc
    - Ne
 
-6. *(nepovinné)* **Chceš vědět, až spustíme? Nech nám e-mail.**
+6. *(nepovinné)* **Studuješ, nebo pracuješ?** — Studuju / Pracuju / Obojí
+
+7. *(nepovinné)* **Chceš vědět, až spustíme? Nech nám e-mail.**
 
 ## Na co se dívat
 

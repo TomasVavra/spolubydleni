@@ -11,7 +11,7 @@ a `[KONTAKTNÍ E-MAIL]`). Bez toho stránku nespouštěj — sbíráš osobní �
 ## Postup (jednorázově, ~10 minut)
 
 1. Přihlas se na https://app.netlify.com přes GitHub.
-2. **Add new site → Import an existing project → GitHub** → vyber `TomasVavra/spolubydleni`
+2. Otevři https://app.netlify.com/start → **Import an existing project → GitHub** → vyber `TomasVavra/spolubydleni`
    (Netlify si řekne o přístup k repu).
 3. Nastavení buildu nech prázdné — `netlify.toml` v repu říká, že se publikuje složka `landing`.
 4. **Deploy**. Web poběží na adrese typu `nazev.netlify.app`; v *Site configuration → Change site name*
