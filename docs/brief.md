@@ -37,13 +37,12 @@ Mimo cílovku pro start: lidé stěhující se za prací / cizinci (chtějí ryc
 ❓ **Kanál pro start** — pro spuštění soustředit lidi na jedno místo (hustota > šíře).
 Kandidáti: FB skupiny o spolubydlení v Praze (obě skupiny), skupiny fakult/kolejí (studenti).
 
-## Čím to bude lepší ❓
+## Čím to bude lepší ✅
 
-Hypotézy k ověření:
+1. **Skupinové hledání** (hlavní tahák) — „hledáme 4. do party na 4+1“, dát se dohromady a pak spolu najít byt
+2. **Profily s preferencemi** — hledání podle lidí (lokalita, rozpočet, životní styl, termín), ne podle bytu
 
-1. párování podle lidí a preferencí, ne podle bytu
-2. skupinové hledání — „hledáme 4. do party na 4+1“
-3. důvěra — ověřené profily, reference od bývalých spolubydlících
+Později: důvěra — ověřené profily, reference od bývalých spolubydlících.
 
 ## Rozsah MVP ❓
 
