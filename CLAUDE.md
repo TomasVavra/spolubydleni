@@ -7,6 +7,21 @@ Projekt: česká platforma pro spolubydlení a střednědobý pronájem (Praha).
 Ověřování zájmu přes landing page. Aplikační kód zatím není, technologie pro MVP
 nevybrané. Než začneš psát kód, zkontroluj `docs/brief.md` a `docs/rozhodnuti.md`.
 
+## Předávka (k 2026-12-01)
+
+Vše pro validaci je připravené, ale **nic ještě neběží**. Další kroky v tomto pořadí:
+
+1. **Nasadit landing page na Netlify** — postup v `docs/nasazeni.md`. Pokus udělat to přes
+   vestavěný prohlížeč aplikace Claude selhal (prohlížeč nebyl pro vlákno dostupný); z cloudového
+   prostředí je Netlify zablokované. Buď to udělá uživatel ručně, nebo znovu přes vestavěný prohlížeč.
+   Netlify nasazuje z větve `main`.
+2. **Zapnout Netlify Forms + e-mailové notifikace**, otestovat formulář, testovací záznam smazat.
+3. **Založit dotazník** skriptem `nastroje/vytvor-dotaznik.gs` (Google Apps Script), odkaz zapsat
+   do `docs/dotaznik.md`.
+4. **Doplnit správce a kontakt** do `landing/zasady.html` (`[JMÉNO SPRÁVCE]`, `[KONTAKTNÍ E-MAIL]`).
+   Uživatel to doplní později — **před šířením odkazu ve skupinách to musí být hotové**.
+5. Šířit příspěvky (`docs/prispevky.md`), vést výsledky v `docs/validace.md`, udělat 5–10 rozhovorů.
+
 ## Struktura
 
 - `landing/` — statická landing page (HTML + CSS, bez buildu), hostuje Netlify (`netlify.toml`),
